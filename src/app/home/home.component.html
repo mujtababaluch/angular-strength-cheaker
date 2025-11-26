@@ -1,0 +1,9 @@
+<div class="home">
+    <h1 class="main-title">{{title}}</h1>
+
+    <h1>{{count}}</h1>
+<button class="btn btn-warning" (click)=" increment()">Increment!!</button>
+<button class="btn btn-danger" [disabled]="count<=0" (click)="decrement()">decrement</button>
+<button class="btn btn-success" (click)="reset()">Reset</button>
+
+</div>

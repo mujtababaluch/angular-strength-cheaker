@@ -1,0 +1,15 @@
+<div class="bulb-card">
+  <h2>Bulb ON/OFF</h2>
+
+  <p>Status: {{ isOn ? 'Bulb is ON' : 'Bulb is OFF' }}</p>
+
+  <img
+    [src]="isOn ? 'Screenshot_2.png' : 'Screenshot_2.png'"
+    width="120"
+  />
+
+  <button (click)="toggleBulb()">
+    {{ isOn ? 'Turn OFF' : 'Turn ON' }}
+  </button>
+  <!-- Single button with interpolation + event binding -->
+</div>

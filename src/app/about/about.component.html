@@ -1,0 +1,12 @@
+
+<input placeholder="Enter Password" [(ngModel)]=" password" />
+<!-- <h1>{{ strength}}</h1> -->
+ <span>{{strength}}</span>
+
+<div class="strength_box">
+  <div class="box" [ngClass]="{'weak':strength=='weak','meduim':strength=='meduim', 'strong': strength=='strong'}"></div>
+  <div class="box" [ngClass]="{'meduim':strength=='meduim', 'strong':  strength=='strong'}"></div>
+  <div class="box" [ngClass]="{'meduim':strength=='meduim', 'strong': strength=='strong'}" ></div>
+  <div class="box" [ngClass]="{'strong': strength=='strong'}"></div>
+  <div class="box" [ngClass]="{'strong': strength=='strong'}"></div>
+</div>

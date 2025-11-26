@@ -1,0 +1,18 @@
+<div class="contact">
+    <label for="inputPassword5"  class="form-label"> Number One</label>
+<input type="Text" #num1  class="form-control" >
+
+ <label for="inputPassword5" class="form-label"> Number Two</label>
+<input type="Text"  #num2   class="form-control" >
+
+<select #operator class="form-control">
+     <option value="">Select One Option </option>
+     <option value="add">Add</option>
+  <option value="subtract">Subtract</option>
+  <option value="multiply">Multiply</option>
+  <option value="divide">Divide</option>
+</select>
+
+<button class="btn btn-success"  (click)=" calulcate(num1.value,num2.value,operator.value)">Result</button>
+<p>The result is {{result}}</p>
+</div>
